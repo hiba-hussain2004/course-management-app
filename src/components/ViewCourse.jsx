@@ -1,5 +1,6 @@
 import axios from 'axios'
 import React, { useEffect, useState } from 'react'
+import CourseNavigation from './CourseNavigation'
 
 const ViewCourse = () => {
     const [data,changeData]=useState([])
@@ -20,6 +21,7 @@ const ViewCourse = () => {
     )
   return (
     <div>
+        <CourseNavigation/>
         <div className="container mt-4">
         <h2 className="text-center mb-4">View All Course</h2>
 
